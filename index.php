@@ -1,13 +1,13 @@
 <?php
 session_start();
-setcookie("user", "Oleh", time() + 3600);
+setcookie("user", "Andrew", time() + 3600);
 echo "<h2>Cookies</h2>";
 
 if (isset($_COOKIE["user"])) {
     echo "Cookie user: " . $_COOKIE["user"] . "<br>";
 }
 
-$_SESSION["name"] = "Oleh";
+$_SESSION["name"] = "Andrew";
 
 echo "<h2>Session</h2>";
 echo $_SESSION["name"];
@@ -19,7 +19,7 @@ require_once "classes/Singleton.php";
 
 echo "<h2>OOP</h2>";
 
-$student = new Student("Ivan", 22);
+$student = new Student("Petro", 22);
 
 echo $student->greet() . "<br>";
 echo $student->study() . "<br>";
@@ -33,8 +33,8 @@ var_dump($one === $two);
 
 echo "<h2>Basic PHP</h2>";
 
-$name = "Oleh";
-$age = 20;
+$name = "Andrew";
+$age = 30;
 
 echo "My name is " . $name . "<br>";
 
@@ -57,7 +57,7 @@ echo $colors[1] . "<br>";
 // Асоціативний масив
 $user = [
     "name" => "Anna",
-    "email" => "anna@test.com"
+    "email" => "annamail@test.com"
 ];
 
 echo $user["email"] . "<br>";
@@ -68,13 +68,15 @@ $array = explode(",", $string);
 print_r($array);
 
 // implode
-echo implode(" | ", $array) . "<br>";
+$array = ['mango', 'melon', 'peach'];
+$string = implode(" - ", $array);
+echo $string;
 
 // Розіменування змінних
 $varName = "city";
 $$varName = "Lviv";
 
-echo $city . "<br>";
+echo $city;
 
 // Порівняння
 $a = 5;
